@@ -1,3 +1,9 @@
+import collections.abc
+
+# Experta / frozendict 1.2 still import the pre-3.10 collections aliases.
+collections.Mapping = collections.abc.Mapping
+collections.MutableMapping = collections.abc.MutableMapping
+
 from experta import Fact
 
 def build_facts(answers):
